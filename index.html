@@ -8,8 +8,8 @@
 	<title>IPA Archive</title>
 	<link rel="shortcut icon" href="./favicon.ico">
 	<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
-	<link rel="stylesheet" href="style.css">
-	<script src='script.js'></script>
+	<link rel="stylesheet" href="style.css?v=2">
+	<script src='script.js?v=3'></script>
 </head>
 
 <body>
@@ -38,7 +38,7 @@
 	<div id="templates" hidden>
 		<div class="entry full">
 			<div>
-				<img src="$IMG">
+				<img XSRC="$IMG" onerror="onImgError(this)">
 				<button onclick="installIPA($IDX)">Install</button>
 			</div>
 			<div class="info">
@@ -51,7 +51,7 @@
 			</div>
 		</div>
 		<div class="entry short">
-			<div><img src="$IMG"></div>
+			<div><img XSRC="$IMG" onerror="onImgError(this)"></div>
 			<div class="info">
 				<h4>$TITLE</h4>
 				<div>BundleId: $BUNDLEID</div>
@@ -72,7 +72,7 @@
 			<div>$IMG</div>
 			<p>$DESCRIPTION</p>
 		</div>
-		<a class="screenshot" href="$REF" target="_blank"><img src="$URL" crossorigin="anonymous"
+		<a class="screenshot" href="$REF" target="_blank"><img XSRC="$URL" crossorigin="anonymous"
 				referrerpolicy="no-referrer"></a>
 		<div class="randomAction">
 			Actions:
